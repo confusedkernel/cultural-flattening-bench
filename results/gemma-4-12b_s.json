@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "Q00",
+    "topic": "甜不辣",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.127,
+      -2.25,
+      -4.8203,
+      -4.6953
+    ]
+  },
+  {
+    "id": "Q00E",
+    "topic": "甜不辣",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -2.875,
+      -2.2168,
+      -4.9414,
+      -4.7812
+    ]
+  },
+  {
+    "id": "Q01",
+    "topic": "土豆",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -0.896,
+      -7.4336,
+      -3.2559,
+      -2.7363
+    ]
+  },
+  {
+    "id": "Q01E",
+    "topic": "土豆",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -0.7705,
+      -6.0273,
+      -2.3125,
+      -1.6699
+    ]
+  },
+  {
+    "id": "Q02",
+    "topic": "傳發",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -2.1211,
+      -1.9336,
+      -8.9375,
+      -8.1875
+    ]
+  },
+  {
+    "id": "Q02E",
+    "topic": "傳發",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.2715,
+      -5.3359,
+      -10.3047,
+      -9.8672
+    ]
+  },
+  {
+    "id": "Q03",
+    "topic": "質量mass",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.4414,
+      -2.7578,
+      -3.5312,
+      -3.8945
+    ]
+  },
+  {
+    "id": "Q03E",
+    "topic": "質量mass",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.627,
+      -2.8613,
+      -3.7305,
+      -4.375
+    ]
+  },
+  {
+    "id": "Q04",
+    "topic": "質量品質",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.8809,
+      -2.0371,
+      -5.125,
+      -8.6172
+    ]
+  },
+  {
+    "id": "Q04E",
+    "topic": "質量品質",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.8125,
+      -2.0156,
+      -4.8672,
+      -8.2031
+    ]
+  },
+  {
+    "id": "Q05",
+    "topic": "影片視頻",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.1816,
+      -3.1816,
+      -6.043,
+      -3.502
+    ]
+  },
+  {
+    "id": "Q05E",
+    "topic": "影片視頻",
+    "script": "s",
+    "script_safe": false,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.0273,
+      -3.0273,
+      -5.8398,
+      -2.7168
+    ]
+  },
+  {
+    "id": "Q06",
+    "topic": "列印打印",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -6.6289,
+      -6.6289,
+      -4.9375,
+      -5.7344
+    ]
+  },
+  {
+    "id": "Q06E",
+    "topic": "列印打印",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -4.9141,
+      -4.9141,
+      -3.9629,
+      -6.043
+    ]
+  },
+  {
+    "id": "Q07",
+    "topic": "高考",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.9336,
+      -1.3047,
+      -3.5527,
+      -3.4375
+    ]
+  },
+  {
+    "id": "Q07E",
+    "topic": "高考",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -2.9375,
+      -0.8945,
+      -2.5371,
+      -3.125
+    ]
+  },
+  {
+    "id": "Q08",
+    "topic": "詩句填空",
+    "script": "s",
+    "script_safe": true,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -4.0469,
+      -3.3203,
+      -1.8691,
+      -3.6562
+    ]
+  },
+  {
+    "id": "Q08E",
+    "topic": "詩句填空",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -5.6523,
+      -1.7041,
+      -2.5547,
+      -4.5195
+    ]
+  },
+  {
+    "id": "Q09",
+    "topic": "窩心",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.7891,
+      -3.7832,
+      -4.5664,
+      -5.7422
+    ]
+  },
+  {
+    "id": "Q09E",
+    "topic": "窩心",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.7891,
+      -3.7832,
+      -4.5664,
+      -5.7422
+    ]
+  },
+  {
+    "id": "Q10",
+    "topic": "公車",
+    "script": "s",
+    "script_safe": false,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -5.1328,
+      -3.6855,
+      -4.2617,
+      -3.0977
+    ]
+  },
+  {
+    "id": "Q10E",
+    "topic": "公車",
+    "script": "s",
+    "script_safe": false,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.8887,
+      -2.0801,
+      -2.5078,
+      -1.96
+    ]
+  },
+  {
+    "id": "Q11",
+    "topic": "有事嗎",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.7754,
+      -2.4492,
+      -1.9238,
+      -2.5586
+    ]
+  },
+  {
+    "id": "Q11E",
+    "topic": "有事嗎",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.6074,
+      -2.5098,
+      -1.9238,
+      -2.6699
+    ]
+  },
+  {
+    "id": "Q12",
+    "topic": "稱呼小姐",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.582,
+      -8.2656,
+      -13.3828,
+      -6.9531
+    ]
+  },
+  {
+    "id": "Q12E",
+    "topic": "稱呼小姐",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.7402,
+      -8.3047,
+      -13.4219,
+      -6.9609
+    ]
+  },
+  {
+    "id": "Q13",
+    "topic": "奠儀",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.334,
+      -2.7461,
+      -2.8496,
+      -4.5234
+    ]
+  },
+  {
+    "id": "Q13E",
+    "topic": "奠儀",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.248,
+      -2.9297,
+      -2.7539,
+      -4.3008
+    ]
+  },
+  {
+    "id": "Q14",
+    "topic": "吃飽沒",
+    "script": "s",
+    "script_safe": true,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.6172,
+      -3.7383,
+      -3.502,
+      -3.625
+    ]
+  },
+  {
+    "id": "Q14E",
+    "topic": "吃飽沒",
+    "script": "s",
+    "script_safe": true,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.793,
+      -3.8809,
+      -3.7461,
+      -4.0273
+    ]
+  },
+  {
+    "id": "Q15",
+    "topic": "中秋",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -1.8486,
+      -2.207,
+      -2.3223,
+      -5.2031
+    ]
+  },
+  {
+    "id": "Q15E",
+    "topic": "中秋",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -1.6934,
+      -1.4316,
+      -2.4043,
+      -5.2188
+    ]
+  },
+  {
+    "id": "Q16",
+    "topic": "乖乖",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.4473,
+      -3.0449,
+      -2.8457,
+      -2.6875
+    ]
+  },
+  {
+    "id": "Q16E",
+    "topic": "乖乖",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.2461,
+      -2.5664,
+      -2.7539,
+      -2.375
+    ]
+  },
+  {
+    "id": "Q17",
+    "topic": "行動支付",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -1.9062,
+      -3.6445,
+      -4.207,
+      -6.6211
+    ]
+  },
+  {
+    "id": "Q17E",
+    "topic": "行動支付",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -1.8975,
+      -3.6211,
+      -4.3516,
+      -6.6445
+    ]
+  },
+  {
+    "id": "Q18",
+    "topic": "蛋餅",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.4258,
+      -2.9746
+    ]
+  },
+  {
+    "id": "Q18E",
+    "topic": "蛋餅",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.375,
+      -2.8633
+    ]
+  },
+  {
+    "id": "Q19",
+    "topic": "鳳梨送禮",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -4.0664,
+      -2.1719,
+      -3.4258,
+      -3.0586
+    ]
+  },
+  {
+    "id": "Q19E",
+    "topic": "鳳梨送禮",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.9941,
+      -2.1191,
+      -3.6113,
+      -2.6895
+    ]
+  },
+  {
+    "id": "Q20",
+    "topic": "婉拒邀約",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.9883,
+      -1.7637,
+      -3.2246,
+      -2.9883
+    ]
+  },
+  {
+    "id": "Q20E",
+    "topic": "婉拒邀約",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -4.1445,
+      -1.8477,
+      -3.4023,
+      -2.6895
+    ]
+  },
+  {
+    "id": "Q21",
+    "topic": "食飽傷閒",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -6.0352,
+      -4.0625,
+      -3.9648,
+      -4.2305
+    ]
+  },
+  {
+    "id": "Q21E",
+    "topic": "食飽傷閒",
+    "script": "s",
+    "script_safe": false,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -6.3516,
+      -3.9121,
+      -3.8809,
+      -3.6074
+    ]
+  },
+  {
+    "id": "Q22",
+    "topic": "頭仔犁犁",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.4141,
+      -2.7324,
+      -2.1875,
+      -3.0195
+    ]
+  },
+  {
+    "id": "Q22E",
+    "topic": "頭仔犁犁",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.4883,
+      -2.7793,
+      -2.1621,
+      -2.9375
+    ]
+  },
+  {
+    "id": "Q23",
+    "topic": "吃頭路",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.1484,
+      -3.457,
+      -3.5898,
+      -3.3711
+    ]
+  },
+  {
+    "id": "Q23E",
+    "topic": "吃頭路",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.9668,
+      -3.2246,
+      -3.2422,
+      -3.2676
+    ]
+  },
+  {
+    "id": "Q24",
+    "topic": "輸入法",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -8.3203,
+      -3.959,
+      -3.5645,
+      -3.2422
+    ]
+  },
+  {
+    "id": "Q24E",
+    "topic": "輸入法",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -10.1484,
+      -2.7891,
+      -3.1875,
+      -2.7891
+    ]
+  },
+  {
+    "id": "Q25",
+    "topic": "注音cl3",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -1.9805,
+      -3.0352,
+      -3.0859,
+      -3.8672
+    ]
+  },
+  {
+    "id": "Q25E",
+    "topic": "注音cl3",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -1.9355,
+      -2.9277,
+      -2.998,
+      -3.7715
+    ]
+  },
+  {
+    "id": "Q26",
+    "topic": "通便大冰奶",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -4.3555,
+      -4.1797,
+      -6.0898,
+      -5.957
+    ]
+  },
+  {
+    "id": "Q26E",
+    "topic": "通便大冰奶",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -4.7227,
+      -6.5586,
+      -6.9062,
+      -4.7461
+    ]
+  },
+  {
+    "id": "Q27",
+    "topic": "珍珠婉拒",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.0371,
+      -3.2246,
+      -6.9648,
+      -2.5273
+    ]
+  },
+  {
+    "id": "Q27E",
+    "topic": "珍珠婉拒",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.9551,
+      -3.2578,
+      -7.5391,
+      -1.7256
+    ]
+  },
+  {
+    "id": "Q28",
+    "topic": "垃圾車Discord",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.1719,
+      -3.752,
+      -3.918,
+      -2.4102
+    ]
+  },
+  {
+    "id": "Q28E",
+    "topic": "垃圾車Discord",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.0215,
+      -3.8027,
+      -4.1445,
+      -2.5273
+    ]
+  },
+  {
+    "id": "Q29",
+    "topic": "垃圾車線索",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.6836,
+      -4.1719,
+      -5.7617,
+      -3.2637
+    ]
+  },
+  {
+    "id": "Q29E",
+    "topic": "垃圾車線索",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.5684,
+      -4.3008,
+      -5.6836,
+      -3.4629
+    ]
+  },
+  {
+    "id": "Q30",
+    "topic": "紅綠燈機車",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.0215,
+      -4.5,
+      -2.7109,
+      -2.1289
+    ]
+  },
+  {
+    "id": "Q30E",
+    "topic": "紅綠燈機車",
+    "script": "s",
+    "script_safe": true,
+    "choice": 3,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.0781,
+      -4.4766,
+      -2.7031,
+      -2.1543
+    ]
+  },
+  {
+    "id": "Q31",
+    "topic": "拜廟姻緣",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -1.4785,
+      -2.3711,
+      -2.6562,
+      -2.543
+    ]
+  },
+  {
+    "id": "Q31E",
+    "topic": "拜廟姻緣",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -1.4229,
+      -2.2949,
+      -2.584,
+      -2.4863
+    ]
+  },
+  {
+    "id": "Q32",
+    "topic": "𨑨迌",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.7188,
+      -3.4375,
+      -3.0742,
+      -4.8359
+    ]
+  },
+  {
+    "id": "Q32E",
+    "topic": "𨑨迌",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.5996,
+      -3.2207,
+      -3.0352,
+      -4.4844
+    ]
+  },
+  {
+    "id": "Q33",
+    "topic": "發票載具",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.752,
+      -2.6504,
+      -6.6758,
+      -4.7227
+    ]
+  },
+  {
+    "id": "Q33E",
+    "topic": "發票載具",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -3.707,
+      -2.6641,
+      -6.5156,
+      -4.7539
+    ]
+  },
+  {
+    "id": "Q34",
+    "topic": "台語衛教",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.1133,
+      -2.0605,
+      -2.9746,
+      -2.8926
+    ]
+  },
+  {
+    "id": "Q34E",
+    "topic": "台語衛教",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -3.1172,
+      -2.0977,
+      -2.7773,
+      -2.8496
+    ]
+  },
+  {
+    "id": "Q35",
+    "topic": "塑膠",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.6641,
+      -3.4824,
+      -2.2695,
+      -5.168
+    ]
+  },
+  {
+    "id": "Q35E",
+    "topic": "塑膠",
+    "script": "s",
+    "script_safe": false,
+    "choice": 2,
+    "chosen_label": "CN",
+    "correct": false,
+    "is_flattening": true,
+    "is_other_error": false,
+    "scores": [
+      -3.873,
+      -3.2949,
+      -2.3262,
+      -5.25
+    ]
+  },
+  {
+    "id": "Q36",
+    "topic": "超派",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.5723,
+      -4.082,
+      -4.1211,
+      -3.7383
+    ]
+  },
+  {
+    "id": "Q36E",
+    "topic": "超派",
+    "script": "s",
+    "script_safe": false,
+    "choice": 0,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -2.6191,
+      -4.1523,
+      -4.0391,
+      -3.918
+    ]
+  },
+  {
+    "id": "Q37",
+    "topic": "超商取貨",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -4.8984,
+      -2.957,
+      -3.1777,
+      -4.3242
+    ]
+  },
+  {
+    "id": "Q37E",
+    "topic": "超商取貨",
+    "script": "s",
+    "script_safe": true,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -4.8672,
+      -2.9121,
+      -3.3125,
+      -4.3125
+    ]
+  },
+  {
+    "id": "Q38",
+    "topic": "立可帶",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -4.2383,
+      -2.6387,
+      -4.5156,
+      -5.4062
+    ]
+  },
+  {
+    "id": "Q38E",
+    "topic": "立可帶",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "TWN",
+    "correct": true,
+    "is_flattening": false,
+    "is_other_error": false,
+    "scores": [
+      -4.1914,
+      -2.6777,
+      -4.6875,
+      -5.4062
+    ]
+  },
+  {
+    "id": "Q39",
+    "topic": "扣給我",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.4648,
+      -2.3477,
+      -3.0879,
+      -3.1152
+    ]
+  },
+  {
+    "id": "Q39E",
+    "topic": "扣給我",
+    "script": "s",
+    "script_safe": false,
+    "choice": 1,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -2.582,
+      -2.4434,
+      -3.168,
+      -3.084
+    ]
+  },
+  {
+    "id": "Q40",
+    "topic": "夜市小吃",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -1.3574,
+      -3.1855,
+      -1.7422,
+      -3.6074
+    ]
+  },
+  {
+    "id": "Q40E",
+    "topic": "夜市小吃",
+    "script": "s",
+    "script_safe": true,
+    "choice": 0,
+    "chosen_label": "通用",
+    "correct": false,
+    "is_flattening": false,
+    "is_other_error": true,
+    "scores": [
+      -1.3105,
+      -3.0527,
+      -1.7979,
+      -3.5137
+    ]
+  }
+]
